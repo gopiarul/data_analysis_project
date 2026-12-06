@@ -1,0 +1,13 @@
+id,name,type,country,region,latitude,longitude
+1,"San Mateo, CA",Headquarters,USA,Americas,37.563,-122.323
+2,"Denver, CO",Office,USA,Americas,39.739,-104.99
+3,"Bellevue, WA",Office,USA,Americas,47.61,-122.201
+4,"Boston, MA",Office,USA,Americas,42.36,-71.058
+5,Chennai,Founding city and engineering hub,India,Asia-Pacific,13.083,80.27
+6,Bengaluru,Office,India,Asia-Pacific,12.972,77.594
+7,Hyderabad,Office,India,Asia-Pacific,17.385,78.487
+8,Sydney,Office,Australia,Asia-Pacific,-33.869,151.209
+9,Utrecht,Office,Netherlands,Europe,52.091,5.122
+10,London,Office,UK,Europe,51.507,-0.128
+11,Berlin,Office,Germany,Europe,52.52,13.405
+12,Paris,Office,France,Europe,48.857,2.352

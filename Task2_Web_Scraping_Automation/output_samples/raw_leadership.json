@@ -1,0 +1,88 @@
+{
+  "source": "https://www.freshworks.com/company/leadership/",
+  "scraped_at": "2026-12-05T00:00:00Z",
+  "note": "Captured from the live page; re-run scraper to regenerate",
+  "people": [
+    {
+      "name": "Dennis Woodside",
+      "title": "CEO and President",
+      "section": "Executive team"
+    },
+    {
+      "name": "Kady Srinivasan",
+      "title": "Chief Marketing Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Tyler Sloat",
+      "title": "Chief Financial Officer and Chief Operating Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Enrique Ortegon",
+      "title": "Interim Global Revenue Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Johanna Jackman",
+      "title": "Chief People Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Murali Swaminathan",
+      "title": "Chief Technology Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Pam Sergeeff",
+      "title": "Chief Legal Officer and General Counsel",
+      "section": "Executive team"
+    },
+    {
+      "name": "Alex Glanz",
+      "title": "Chief Strategy Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Ryan Manning",
+      "title": "Chief Product and Technology Officer",
+      "section": "Executive team"
+    },
+    {
+      "name": "Roxanne S. Austin",
+      "title": "Chairperson of the Board",
+      "section": "Board of directors"
+    },
+    {
+      "name": "Johanna Flower",
+      "title": "Independent Director",
+      "section": "Board of directors"
+    },
+    {
+      "name": "Sameer Gandhi",
+      "title": "Independent Director",
+      "section": "Board of directors"
+    },
+    {
+      "name": "Randy Gottfried",
+      "title": "Independent Director",
+      "section": "Board of directors"
+    },
+    {
+      "name": "Barry Padgett",
+      "title": "Independent Director",
+      "section": "Board of directors"
+    },
+    {
+      "name": "Frank Pelzer",
+      "title": "Independent Director",
+      "section": "Board of directors"
+    }
+  ],
+  "socials": [
+    "https://linkedin.com/company/freshworks-inc",
+    "https://twitter.com/FreshworksInc",
+    "https://www.facebook.com/FreshworksInc",
+    "https://www.youtube.com/c/FreshworksInc"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2023,
+  "evidence": "joined Freshworks as Chief People Officer in 2023"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Airtable",
+  "evidence": "Chief People Officer at Airtable"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Pure Storage",
+  "evidence": "Chief Human Resources Officer at Pure Storage"
+ },
+ {
+  "field": "previous_companies",
+  "value": "LinkedIn",
+  "evidence": "Vice President of HR at LinkedIn"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Microsoft",
+  "evidence": "earlier worked at Microsoft"
+ },
+ {
+  "field": "education",
+  "value": "Bachelor of Business degree from Queensland University of Technology",
+  "evidence": "Bachelor of Business degree from Queensland University of Technology"
+ }
+]

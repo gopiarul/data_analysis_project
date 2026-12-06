@@ -1,0 +1,22 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2019,
+  "evidence": "served on the Freshworks board since December 2019"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Accel",
+  "evidence": "partner at Accel"
+ },
+ {
+  "field": "education",
+  "value": "B.S. and M.S. degrees in Electrical Engineering and Computer Science from MIT",
+  "evidence": "B.S. and M.S. degrees in Electrical Engineering and Computer Science from MIT"
+ },
+ {
+  "field": "education",
+  "value": "MBA from the Stanford Graduate School of Business",
+  "evidence": "MBA from the Stanford Graduate School of Business"
+ }
+]

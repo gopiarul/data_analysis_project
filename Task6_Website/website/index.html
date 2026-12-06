@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Freshworks Company Intelligence</title>
+<meta name="description" content="Interactive company intelligence dashboard for Freshworks: leadership, network, products, offices and funding, built from public sources.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9A%A1%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Outfit:wght@400;500;600;700&display=swap">
+<script src="vendor/chart.umd.js"></script>
+<style>
+:root{--bg:#140a2b;--card:#21123f;--tx:#f3ecff;--mu:#b7a6d9;--ac:#ff7aa6;--bd:#3a2a63;--ink:#0e0620;--sh:0 8px 24px -12px #000;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#140a2b;--card:#21123f;--tx:#f3ecff;--mu:#b7a6d9;--ac:#ff7aa6;--bd:#3a2a63;--ink:#0e0620;--sh:0 8px 24px -12px #000;color-scheme:dark}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 "Outfit",system-ui,sans-serif}
+h1,h2,h3{font-family:"Syne","Outfit",system-ui,sans-serif;line-height:1.1;margin:0}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:6px;align-items:center;padding:10px 22px;background:#1a0a3aee;backdrop-filter:blur(10px);overflow-x:auto}
+nav b{font:800 18px "Syne",sans-serif;color:#fff;margin-right:auto;white-space:nowrap}
+nav a{color:#d9c9f5;text-decoration:none;padding:7px 13px;border-radius:99px;font-weight:500;font-size:14px;white-space:nowrap}nav a:hover,nav a:focus-visible{background:#ffffff1f;color:#fff;outline:0}
+.hero{background:radial-gradient(900px 420px at 88% -10%,#ff4f8166,transparent),radial-gradient(700px 400px at 0% 115%,#7c3aed77,transparent),var(--ink);color:#fff;padding:64px 22px 40px}
+.wrap{max-width:1120px;margin:auto}.hero h1{font-size:clamp(32px,5.2vw,56px);font-weight:800;max-width:18ch;letter-spacing:-.02em}
+.hero p{color:#d9c9f5;max-width:58ch;margin:18px 0 34px;font-size:18px}
+.rail{display:flex;overflow-x:auto;padding:22px 4px 8px;gap:0;scrollbar-width:thin}
+.ev{flex:0 0 118px;background:none;border:0;color:#b9a4e0;text-align:left;cursor:pointer;position:relative;padding:0 8px 0 0;font:inherit}
+.ev::before{content:"";display:block;height:2px;background:#ffffff30;margin-bottom:14px}
+.ev i{position:absolute;top:-6px;left:0;width:14px;height:14px;border-radius:50%;background:var(--ink);border:2px solid #ff7aa6}
+.ev b{display:block;font:700 22px "Syne",sans-serif;color:#fff}.ev span{font-size:13px;line-height:1.3;display:block}
+.ev[aria-pressed=true] i{background:#ff7aa6;box-shadow:0 0 0 5px #ff7aa644}.ev:focus-visible{outline:2px solid #fff;outline-offset:4px}
+#evd{margin-top:14px;background:#ffffff12;border:1px solid #ffffff22;border-radius:14px;padding:16px 20px;max-width:720px;min-height:78px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin:-28px auto 0;position:relative;background:var(--card);border-radius:18px;box-shadow:var(--sh);overflow:hidden}
+.kpis div{padding:20px 22px;border-right:1px solid var(--bd)}.kpis div:last-child{border:0}.kpis b{color:var(--ac);display:block;font:800 30px "Syne",sans-serif}.kpis span{color:var(--mu);font-size:14px}
+section{padding:56px 0 8px;scroll-margin-top:50px}h2{font-size:clamp(26px,4vw,38px);font-weight:800;letter-spacing:-.01em}.sub{color:var(--mu);margin:8px 0 24px;max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;box-shadow:var(--sh)}
+.prod{display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:12px;box-shadow:none}.prod i{width:10px;height:10px;border-radius:3px;flex:none}.prod small{color:var(--mu);display:block;line-height:1.2}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.chip{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 14px;border-radius:99px;font:500 14px inherit;font-family:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#1a0a3a;font-weight:600}.chip:focus-visible,input:focus-visible,.person:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+input{width:100%;padding:12px 16px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;margin-bottom:12px}
+.person{display:flex;gap:14px;align-items:center;cursor:pointer;text-align:left;font:inherit;color:inherit;border-top:4px solid var(--g)}.person:hover{transform:translateY(-3px);box-shadow:0 14px 30px -14px #1a0a3a55}
+.av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:700 18px "Syne",sans-serif}
+.person b{display:block;line-height:1.2}.person small{color:var(--mu);display:block;line-height:1.35;margin-top:3px}
+.st{font-size:12.5px;margin-top:6px;display:flex;align-items:center;gap:6px;color:var(--mu)}.st i{width:8px;height:8px;border-radius:50%;background:#16a34a}.st.w i{background:#f59e0b}
+dialog{border:0;border-radius:20px 0 0 20px;margin:0 0 0 auto;height:100%;max-height:100%;width:min(440px,100%);background:var(--card);color:var(--tx);padding:30px;box-shadow:-20px 0 50px #0006}dialog::backdrop{background:#0e0620aa}
+dialog .av{width:72px;height:72px;font-size:26px;margin-bottom:14px}dialog h3{font-size:28px}.btn{display:inline-block;margin-top:14px;padding:10px 18px;border-radius:99px;background:var(--ac);color:#1a0a3a;font-weight:600;text-decoration:none;border:0;font:500 15px inherit;font-family:inherit;cursor:pointer}.btn.o{background:none;border:1px solid var(--bd);color:var(--tx);margin-left:6px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px}svg text{fill:var(--tx);font:12px "Outfit",sans-serif}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mu);margin-top:6px}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.sc{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14.5px}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--bd);vertical-align:top}th{color:var(--mu);font-weight:500}
+canvas{max-height:270px}h3.t{font-size:18px;margin-bottom:12px}.meter{height:12px;border-radius:99px;background:var(--bd);overflow:hidden;margin:14px 0}.meter div{height:100%;background:linear-gradient(90deg,#ffb703,#d92b6b)}
+a{color:var(--ac)}footer{color:var(--mu);text-align:center;padding:50px 22px;font-size:14px}
+@media(prefers-reduced-motion:no-preference){.person{transition:transform .18s,box-shadow .18s}}
+.dl{text-decoration:none;color:inherit;display:block}.dl b{color:var(--ac)}.dl small{display:block;color:var(--mu)}.dl:hover{border-color:var(--ac)}
+nav a[aria-current]{background:#ffffff24;color:#fff}figure img{display:block}
+@media(max-width:600px){.hero{padding:44px 16px 30px}nav{padding:8px 12px}.kpis div{padding:14px}.kpis b{font-size:24px}dialog{border-radius:0}}
+</style></head><body>
+<nav><b>Freshworks Intelligence</b><a href="#overview">Overview</a><a href="#leadership">Leadership</a><a href="#network">Network</a><a href="#insights">Insights</a><a href="#quality">Data quality</a><a href="#powerbi" id="nav-pbi" hidden>Power BI</a><a href="#downloads">Data</a></nav>
+<header class="hero"><div class="wrap"><h1>Who runs Freshworks, who backs it, and how it got here</h1>
+<p id="hd"></p><div class="rail" id="rail"></div><div id="evd" aria-live="polite"></div></div></header>
+<main class="wrap">
+<div class="kpis" id="kpis"></div>
+<section id="overview"><h2>Company at a glance</h2><p class="sub">Profile, products and presence, collected from the company site and public sources.</p>
+<div class="grid" id="facts"></div><h3 class="t" style="margin-top:30px">Products and services</h3><div class="grid" id="prods"></div></section>
+<section id="leadership"><h2>Leadership and executives</h2><p class="sub">Select a person for their background, summary and source. Amber dots mark profiles that rely on third-party sources or still need a verified bio.</p>
+<input id="q" type="search" placeholder="Search by name, title or background" aria-label="Search leadership"><div class="chips" id="chips"></div><div class="grid" id="people"></div></section>
+<section id="network"><h2>Company network</h2><p class="sub">Investors, acquisitions and the people connected to Freshworks. Select a node for details.</p>
+<div class="two"><div class="card"><svg id="net" viewBox="0 0 420 420" width="100%" role="img" aria-label="Network graph"></svg><div class="lg" id="lg"></div><p id="nd" style="margin:10px 0 0;min-height:48px"></p></div>
+<div class="card sc"><table><thead><tr><th>Name</th><th>Relationship</th><th>Detail</th></tr></thead><tbody id="nt"></tbody></table></div></div></section>
+<section id="insights"><h2>Visualizations</h2><p class="sub">Built directly from the collected dataset.</p><div class="two">
+<div class="card"><h3 class="t">Leadership by function (click a slice to filter)</h3><canvas id="c1"></canvas></div><div class="card"><h3 class="t">Products by category</h3><canvas id="c2"></canvas></div>
+<div class="card"><h3 class="t">Funding rounds (US$ million)</h3><canvas id="c3"></canvas></div><div class="card"><h3 class="t">Acquisitions by year</h3><canvas id="c4"></canvas></div><div class="card"><h3 class="t">Leadership by designation</h3><canvas id="c5"></canvas></div><div class="card"><h3 class="t">Offices by region</h3><canvas id="c6"></canvas></div><div class="card"><h3 class="t">Offices by country</h3><canvas id="c7"></canvas></div><div class="card"><h3 class="t">Where leaders came from</h3><canvas id="c8"></canvas></div><div class="card"><h3 class="t">When leaders joined or founded</h3><canvas id="c9"></canvas></div></div>
+<h3 class="t" style="margin-top:30px">Locations</h3><div class="grid" id="locs"></div></section>
+<section id="quality"><h2>Data quality</h2><div class="card" id="dq" style="margin-top:20px"></div></section>
+<section id="powerbi" hidden><h2>Power BI dashboard</h2><p class="sub">The same dataset modelled and visualised in Power BI Desktop.</p><div class="grid" id="pbi" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"></div></section>
+<section id="downloads"><h2>Download the data</h2><p class="sub">Everything on this site is built from these structured files.</p><div class="grid">
+<a class="card dl" href="downloads/people.csv" download><b>people.csv</b><small>Leadership, backgrounds and AI-extracted fields</small></a>
+<a class="card dl" href="downloads/network.csv" download><b>network.csv</b><small>Investors and acquisitions</small></a>
+<a class="card dl" href="downloads/products.csv" download><b>products.csv</b><small>Products and categories</small></a>
+<a class="card dl" href="downloads/freshworks.json" download><b>freshworks.json</b><small>The complete dataset</small></a>
+<a class="card dl" href="downloads/freshworks.db" download><b>freshworks.db</b><small>SQLite database, 11 tables</small></a>
+<a class="card dl" href="downloads/missing_report.csv" download><b>missing_report.csv</b><small>What is still missing, per person</small></a></div></section>
+</main><footer>Compiled from public sources. Leadership page captured <span id="ts"></span>.</footer>
+<dialog id="dlg" aria-label="Profile"></dialog>
+<script src="data.js"></script>
+<script>
+const D=window.DATA,C=D.company,$=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const GC={"Executive Leadership":"#d92b6b","Finance & Operations":"#0e9f84","Technology & Product":"#7c3aed","Go-to-Market":"#f08c00","Corporate Functions":"#2563eb","Board of Directors":"#64748b","Founders":"#c2410c"};
+const TL=[["2010","Founded in Chennai","Girish Mathrubootham and Shan Krishnasamy launch Freshdesk on 13 October 2010."],["2012","Tiger Global joins","Series B of US$5M with Accel and Tiger Global."],["2015","First acquisition","1CLICK.io, a video chat and co-browsing platform, is acquired in August."],["2018","Unicorn round","US$100M led by Accel and Sequoia; headquarters move to San Mateo."],["2021","Nasdaq listing","IPO in September: 28.5M shares at US$36, about US$1.03B raised."],["2024","New CEO, Device42","Dennis Woodside becomes CEO; Device42 is acquired for US$230M."],["2026","Leadership refresh","Kady Srinivasan joins as CMO in January; Ryan Manning becomes Chief Product and Technology Officer in August."]];
+$("#hd").textContent=C.name+" builds "+C.domain.toLowerCase()+". Founded in "+C.origin+", now headquartered in San Mateo and listed on Nasdaq as FRSH.";
+$("#rail").innerHTML=TL.map((e,i)=>'<button class="ev" data-i="'+i+'" aria-pressed="false"><i></i><b>'+e[0]+'</b><span>'+e[1]+'</span></button>').join("");
+const pick=i=>{document.querySelectorAll(".ev").forEach((b,j)=>b.setAttribute("aria-pressed",i==j));$("#evd").innerHTML="<b>"+TL[i][0]+" - "+esc(TL[i][1])+"</b><br>"+esc(TL[i][2])};
+document.querySelectorAll(".ev").forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(TL.length-1);
+$("#kpis").innerHTML=[["5,000+","employees"],["67,000+","customers"],[D.locations.length,"offices found"],[D.products.length,"products"],[D.acquisitions.length,"acquisitions"],[D.people.length,"people profiled"]].map(k=>"<div><b>"+k[0]+"</b><span>"+k[1]+"</span></div>").join("");
+$("#facts").innerHTML=[["Founded",C.founded],["Headquarters",C.hq],["Industry",C.industry],["Listing",C.ipo],["Website",'<a href="'+C.website+'" target="_blank" rel="noopener">freshworks.com</a>'],["Social",Object.entries(C.socials).map(([k,v])=>'<a href="'+v+'" target="_blank" rel="noopener">'+k+'</a>').join(", ")]].map(([k,v])=>'<div class="card"><small style="color:var(--mu)">'+k+'</small><div style="font-weight:700;margin-top:4px">'+v+'</div></div>').join("");
+const PC={"ITSM":"#d92b6b","Customer Service (CX)":"#0e9f84","CRM":"#f08c00","Marketing":"#2563eb","Platform & AI":"#7c3aed"};
+$("#prods").innerHTML=D.products.map(p=>'<div class="card prod"><i style="background:'+(PC[p[1]]||"#64748b")+'"></i><div><b>'+esc(p[0])+'</b><small>'+esc(p[1])+'</small></div></div>').join("");
+let cur="";const groups=Object.keys(GC).filter(g=>D.people.some(p=>p.group==g));
+$("#chips").innerHTML=['<button class="chip" data-g="" aria-pressed="true">All ('+D.people.length+')</button>'].concat(groups.map(g=>'<button class="chip" data-g="'+esc(g)+'" aria-pressed="false">'+esc(g)+'</button>')).join("");
+const ini=n=>n.split(" ").filter(x=>/^[A-Z]/.test(x)).map(x=>x[0]).slice(0,2).join("");
+function draw(){const q=$("#q").value.toLowerCase();$("#people").innerHTML=D.people.map((p,i)=>[p,i]).filter(([p])=>(!cur||p.group==cur)&&(p.name+" "+p.title+" "+p.bg).toLowerCase().includes(q)).map(([p,i])=>'<button class="card person" style="--g:'+GC[p.group]+'" data-i="'+i+'"><span class="av">'+esc(ini(p.name))+'</span><span><b>'+esc(p.name)+'</b><small>'+esc(p.title)+'</small><span class="st '+(p.bg_missing||/third-party|verify/i.test(p.source)?"w":"")+'"><i></i>'+(p.bg_missing?"Needs verification":/third-party|verify/i.test(p.source)?"Third-party source":"Verified background")+'</span></span></button>').join("")||'<p class="sub">No match. Try a different name or clear the filter.</p>'}
+document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{cur=c.dataset.g;document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x==c));draw()});
+$("#q").oninput=draw;draw();
+$("#people").onclick=e=>{const b=e.target.closest(".person");if(b)openP(+b.dataset.i)};function openP(i){const p=D.people[i],d=$("#dlg");
+d.innerHTML='<span class="av" style="--g:'+GC[p.group]+'">'+esc(ini(p.name))+'</span><h3>'+esc(p.name)+'</h3><p style="font-weight:700;margin:6px 0">'+esc(p.title)+'</p><p>'+esc(p.summary)+'</p>'+(p.previous_companies?'<p><b>Previously:</b> '+esc(p.previous_companies)+'</p>':'')+(p.education?'<p><b>Education:</b> '+esc(p.education)+'</p>':'')+'<p style="color:var(--mu);font-size:14px">'+esc(p.bg)+'<br>Source: '+esc(p.source)+'</p><a class="btn" href="'+p.linkedin_search+'" target="_blank" rel="noopener">Find on LinkedIn</a><button class="btn o" id="cl">Close</button>';
+d.showModal();$("#cl").onclick=()=>d.close()};$("#dlg").onclick=e=>{if(e.target.id=="dlg")e.target.close()};
+const TC={Investor:"#0e9f84",Acquisition:"#f08c00",Person:"#7c3aed"},nodes=[...D.investors.map(i=>[i[0],"Investor",i[2]]),...D.acquisitions.map(a=>[a[0],"Acquisition",a[2]+", "+a[1]]),...D.people.map((p,i)=>[p,i]).filter(([p])=>p.group!="Board of Directors").map(([p,i])=>[p.name,"Person",p.title,i])];
+let s="",R=160;nodes.forEach((n,i)=>{const t=2*Math.PI*i/nodes.length-Math.PI/2,x=210+R*Math.cos(t),y=210+R*Math.sin(t),right=Math.cos(t)>=0;
+s+='<line x1="210" y1="210" x2="'+x+'" y2="'+y+'" stroke="'+TC[n[1]]+'" stroke-opacity=".35"/><g class="nd" data-i="'+i+'" tabindex="0" style="cursor:pointer"><circle cx="'+x+'" cy="'+y+'" r="9" fill="'+TC[n[1]]+'"/><text x="'+(x+(right?14:-14))+'" y="'+(y+4)+'" text-anchor="'+(right?"start":"end")+'" style="font-size:'+(n[0].length>14?10:11)+'px">'+esc(n[0].length>19?n[0].slice(0,18)+"...":n[0])+'</text></g>'});
+$("#net").innerHTML=s+'<circle cx="210" cy="210" r="30" fill="#d92b6b"/><text x="210" y="214" text-anchor="middle" style="fill:#fff;font-weight:700">Freshworks</text>';
+$("#lg").innerHTML=Object.entries(TC).map(([k,v])=>'<span><i style="background:'+v+'"></i>'+k+'</span>').join("");
+const sel=g=>{const n=nodes[+g.dataset.i];$("#nd").innerHTML="<b>"+esc(n[0])+"</b> ("+n[1].toLowerCase()+"): "+esc(n[2])+(n[3]!==undefined?' <a href="#" onclick="openP('+n[3]+');return false">View profile</a>':"")};
+document.querySelectorAll(".nd").forEach(g=>{g.onclick=()=>sel(g);g.onkeydown=e=>{if(e.key=="Enter")sel(g)}});$("#nd").textContent="Select a node to see how it connects to Freshworks.";
+$("#nt").innerHTML=[...D.investors.map(i=>[i[0],"Investor",i[2]]),...D.acquisitions.map(a=>[a[0],"Acquired "+a[1],a[2]+" ("+a[3]+")"])].map(r=>"<tr><td><b>"+esc(r[0])+"</b></td><td>"+esc(r[1])+"</td><td>"+esc(r[2])+"</td></tr>").join("");
+const cnt=a=>a.reduce((m,k)=>(m[k]=(m[k]||0)+1,m),{}),pc=cnt(D.people.map(p=>p.group)),pr=cnt(D.products.map(p=>p[1])),ay=cnt(D.acquisitions.map(a=>a[1].slice(0,4)));
+Chart.defaults.color='#b7a6d9';Chart.defaults.borderColor='#3a2a63';
+const mk=(id,type,o,cols,ex)=>new Chart($(id),{type,data:{labels:Object.keys(o),datasets:[{data:Object.values(o),backgroundColor:cols||"#d92b6b",borderRadius:type=="bar"?6:0,borderWidth:0}]},options:{plugins:{legend:{display:type=="doughnut",position:"bottom"}},scales:type=="bar"?{[ex&&ex.indexAxis=="y"?"x":"y"]:{beginAtZero:true,ticks:{precision:0}}}:{},...(ex||{})}});
+mk("#c1","doughnut",pc,Object.keys(pc).map(k=>GC[k]),{onClick:(e,els,ch)=>{if(els.length){cur=ch.data.labels[els[0].index];document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x.dataset.g==cur));draw();$("#leadership").scrollIntoView()}}});mk("#c2","bar",pr,Object.keys(pr).map(k=>PC[k]||"#64748b"));mk("#c3","bar",Object.fromEntries(D.funding.map(f=>[f[0],f[1]])),"#0e9f84");mk("#c4","bar",ay,"#f08c00");
+const des=p=>p.group=="Board of Directors"?(/chair/i.test(p.title)?"Board chair":"Independent director"):p.group=="Founders"?"Co-founder":/^(chief|ceo)/i.test(p.title)?"C-suite":"Other executive";
+mk("#c5","doughnut",cnt(D.people.map(des)),["#d92b6b","#64748b","#0e9f84","#c2410c","#f08c00"]);
+mk("#c6","doughnut",cnt(D.locations.map(l=>l[3])),["#d92b6b","#0e9f84","#7c3aed"]);
+mk("#c7","bar",cnt(D.locations.map(l=>l[2])),"#2563eb");
+const emp=cnt(D.people.flatMap(p=>p.previous_companies?p.previous_companies.split("; "):[])),topEmp=Object.entries(emp).sort((a,b)=>b[1]-a[1]).slice(0,8);
+mk("#c8","bar",Object.fromEntries(topEmp),"#7c3aed",{indexAxis:"y"});
+mk("#c9","bar",cnt(D.people.map(p=>p.joined_year).filter(Boolean).sort()),"#0e9f84");
+$("#locs").innerHTML=D.locations.map(l=>'<div class="card"><b>'+esc(l[0])+'</b><br><span style="color:var(--mu)">'+esc(l[2])+' - '+esc(l[1])+'</span></div>').join("")+'<div class="card"><b>13 locations per the company</b><br><span style="color:var(--mu)">12 identified from the official contact pages.</span></div>';
+const Q=D.quality,ok=Q.people-Q.missing_bg;$("#dq").innerHTML='<b>'+ok+' of '+Q.people+' profiles have a source-backed background ('+D.people.filter(p=>!p.bg_missing&&!/third-party|verify/i.test(p.source)).length+' from official or company sources)</b><div class="meter"><div style="width:'+Math.round(100*ok/Q.people)+'%"></div></div><p style="margin:0 0 10px">AI extraction: '+Q.ai_ok+' facts confirmed against source text; '+Q.ai_bad+' rejected.</p><p style="margin:0;color:var(--mu)">Profiles without a source-backed bio are flagged instead of being filled in by AI. Where sources disagree, such as a co-founder\'s departure year, the conflict is recorded rather than resolved by guessing.</p>';
+$("#ts").textContent=Q.scraped_at.slice(0,10);
+const SH=[["Company overview","assets/powerbi-1.png"],["Leadership","assets/powerbi-2.png"],["Network and insights","assets/powerbi-3.png"]];
+SH.forEach(([t,src])=>{const im=new Image();im.onload=()=>{$("#pbi").insertAdjacentHTML("beforeend",'<figure class="card" style="margin:0"><img src="'+src+'" alt="Power BI report page: '+t+'" style="width:100%;border-radius:10px"><figcaption style="color:var(--mu);margin-top:8px">'+t+'</figcaption></figure>');$("#powerbi").hidden=false;$("#nav-pbi").hidden=false};im.src=src});
+const links=[...document.querySelectorAll("nav a")],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")=="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("main section").forEach(s=>io.observe(s));
+</script></body></html>

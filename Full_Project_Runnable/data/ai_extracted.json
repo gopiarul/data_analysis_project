@@ -1,0 +1,187 @@
+{
+  "people": {
+    "Alex Glanz": {
+      "joined_year": 2024,
+      "previous_companies": [
+        "Medallia",
+        "Manuscripted"
+      ],
+      "education": [],
+      "source": "Third-party profiles (TheOrg, Village); verify"
+    },
+    "Barry Padgett": {
+      "joined_year": 2020,
+      "previous_companies": [
+        "Stripe"
+      ],
+      "education": [],
+      "source": "Freshworks board announcement 2021; third-party for current role"
+    },
+    "Dennis Woodside": {
+      "joined_year": 2022,
+      "previous_companies": [
+        "Dropbox",
+        "Google",
+        "Motorola Mobility"
+      ],
+      "education": [
+        "B.S. in Industrial Relations from Cornell University",
+        "J.D. from Stanford Law School"
+      ],
+      "source": "freshworks.com/company/leadership"
+    },
+    "Enrique Ortegon": {
+      "joined_year": 2025,
+      "previous_companies": [
+        "DocuSign",
+        "Salesforce"
+      ],
+      "education": [
+        "bachelor's degree in Economics from Tecnologico de Monterrey",
+        "MBA from Stanford Graduate School of Business"
+      ],
+      "source": "Freshworks press release, Oct 2025"
+    },
+    "Frank Pelzer": {
+      "joined_year": 2023,
+      "previous_companies": [],
+      "education": [],
+      "source": "Third-party summary of Freshworks board page; verify"
+    },
+    "Girish Mathrubootham": {
+      "joined_year": 2010,
+      "previous_companies": [
+        "Zoho"
+      ],
+      "education": [],
+      "source": "freshworks.com; Wikipedia"
+    },
+    "Johanna Flower": {
+      "joined_year": 2020,
+      "previous_companies": [
+        "CrowdStrike"
+      ],
+      "education": [
+        "B.A. in Business Administration from Brighton University"
+      ],
+      "source": "Freshworks leadership page"
+    },
+    "Johanna Jackman": {
+      "joined_year": 2023,
+      "previous_companies": [
+        "Airtable",
+        "Pure Storage",
+        "LinkedIn",
+        "Microsoft"
+      ],
+      "education": [
+        "Bachelor of Business degree from Queensland University of Technology"
+      ],
+      "source": "Freshworks press release, Aug 2023"
+    },
+    "Kady Srinivasan": {
+      "joined_year": 2026,
+      "previous_companies": [
+        "You.com",
+        "Lightspeed Commerce",
+        "Klaviyo",
+        "Owlet Baby Care",
+        "Dropbox"
+      ],
+      "education": [
+        "MBA from the University of North Carolina at Chapel Hill",
+        "engineering degree from RV College of Engineering"
+      ],
+      "source": "Freshworks press release, Jan 2026"
+    },
+    "Murali Swaminathan": {
+      "joined_year": null,
+      "previous_companies": [
+        "ServiceNow"
+      ],
+      "education": [],
+      "source": "Freshworks press release; Inc42"
+    },
+    "Pam Sergeeff": {
+      "joined_year": 2021,
+      "previous_companies": [
+        "TiVo",
+        "Rovi",
+        "Macrovision",
+        "Veritas Software"
+      ],
+      "education": [],
+      "source": "Freshworks press release, Aug 2021"
+    },
+    "Randy Gottfried": {
+      "joined_year": 2018,
+      "previous_companies": [
+        "AppDynamics"
+      ],
+      "education": [
+        "B.B.A. in Accounting from the University of Michigan",
+        "MBA from Northwestern University's Kellogg School of Management"
+      ],
+      "source": "Freshworks leadership and board pages"
+    },
+    "Roxanne S. Austin": {
+      "joined_year": 2021,
+      "previous_companies": [
+        "DIRECTV",
+        "Move Networks",
+        "Hughes Electronics",
+        "Deloitte & Touche"
+      ],
+      "education": [
+        "B.B.A. in Accounting and Business Administration from the University of Texas at San Antonio"
+      ],
+      "source": "Freshworks leadership and board pages"
+    },
+    "Ryan Manning": {
+      "joined_year": 2026,
+      "previous_companies": [
+        "BMC Helix",
+        "ServiceNow",
+        "FreeAgent CRM"
+      ],
+      "education": [
+        "bachelor's degree in accounting and finance from San Diego State University"
+      ],
+      "source": "Freshworks press release, Jul 2026"
+    },
+    "Sameer Gandhi": {
+      "joined_year": 2019,
+      "previous_companies": [
+        "Accel"
+      ],
+      "education": [
+        "B.S. and M.S. degrees in Electrical Engineering and Computer Science from MIT",
+        "MBA from the Stanford Graduate School of Business"
+      ],
+      "source": "Accel profile; Freshworks board page"
+    },
+    "Shan Krishnasamy": {
+      "joined_year": 2010,
+      "previous_companies": [
+        "Zoho"
+      ],
+      "education": [],
+      "source": "freshworks.com/theworks; Wikipedia"
+    },
+    "Tyler Sloat": {
+      "joined_year": 2020,
+      "previous_companies": [
+        "Zuora",
+        "NetApp",
+        "Siebel Systems"
+      ],
+      "education": [
+        "B.A. in Economics from Boston College",
+        "MBA from Stanford University Graduate School of Business"
+      ],
+      "source": "Freshworks leadership page and SEC filings"
+    }
+  },
+  "rejected": [],
+  "verified_facts": 69
+}

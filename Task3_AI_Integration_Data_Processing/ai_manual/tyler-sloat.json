@@ -1,0 +1,32 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2020,
+  "evidence": "joined Freshworks as CFO in 2020"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Zuora",
+  "evidence": "CFO at Zuora"
+ },
+ {
+  "field": "previous_companies",
+  "value": "NetApp",
+  "evidence": "NetApp"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Siebel Systems",
+  "evidence": "Siebel Systems"
+ },
+ {
+  "field": "education",
+  "value": "B.A. in Economics from Boston College",
+  "evidence": "B.A. in Economics from Boston College"
+ },
+ {
+  "field": "education",
+  "value": "MBA from Stanford University Graduate School of Business",
+  "evidence": "MBA from Stanford University Graduate School of Business"
+ }
+]

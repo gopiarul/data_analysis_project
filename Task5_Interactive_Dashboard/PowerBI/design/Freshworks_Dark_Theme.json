@@ -1,0 +1,98 @@
+{
+ "name": "Freshworks Dark",
+ "dataColors": [
+  "#ff7aa6",
+  "#0e9f84",
+  "#7c3aed",
+  "#f08c00",
+  "#2563eb",
+  "#c2410c",
+  "#64748b",
+  "#d92b6b"
+ ],
+ "background": "#21123f",
+ "foreground": "#f3ecff",
+ "tableAccent": "#ff7aa6",
+ "textClasses": {
+  "callout": {
+   "fontSize": 28,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#f3ecff"
+  },
+  "title": {
+   "fontSize": 13,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#f3ecff"
+  },
+  "header": {
+   "fontSize": 12,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#b7a6d9"
+  },
+  "label": {
+   "fontSize": 10,
+   "fontFace": "Segoe UI",
+   "color": "#f3ecff"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#21123f"
+       }
+      },
+      "transparency": 15
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#3a2a63"
+       }
+      },
+      "radius": 14
+     }
+    ],
+    "title": [
+     {
+      "show": true,
+      "fontColor": {
+       "solid": {
+        "color": "#f3ecff"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#140a2b"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#140a2b"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

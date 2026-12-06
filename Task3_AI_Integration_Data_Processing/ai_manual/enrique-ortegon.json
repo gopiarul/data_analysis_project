@@ -1,0 +1,27 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2025,
+  "evidence": "joined Freshworks in 2025"
+ },
+ {
+  "field": "previous_companies",
+  "value": "DocuSign",
+  "evidence": "executive roles at DocuSign"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Salesforce",
+  "evidence": "DocuSign and Salesforce"
+ },
+ {
+  "field": "education",
+  "value": "bachelor's degree in Economics from Tecnologico de Monterrey",
+  "evidence": "bachelor's degree in Economics from Tecnologico de Monterrey"
+ },
+ {
+  "field": "education",
+  "value": "MBA from Stanford Graduate School of Business",
+  "evidence": "MBA from Stanford Graduate School of Business"
+ }
+]

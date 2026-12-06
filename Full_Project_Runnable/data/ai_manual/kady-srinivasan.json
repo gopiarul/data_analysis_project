@@ -1,0 +1,42 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2026,
+  "evidence": "joined Freshworks as Chief Marketing Officer in January 2026"
+ },
+ {
+  "field": "previous_companies",
+  "value": "You.com",
+  "evidence": "CMO at You.com"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Lightspeed Commerce",
+  "evidence": "Lightspeed Commerce"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Klaviyo",
+  "evidence": "Klaviyo"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Owlet Baby Care",
+  "evidence": "Owlet Baby Care"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Dropbox",
+  "evidence": "she worked at Dropbox"
+ },
+ {
+  "field": "education",
+  "value": "MBA from the University of North Carolina at Chapel Hill",
+  "evidence": "MBA from the University of North Carolina at Chapel Hill"
+ },
+ {
+  "field": "education",
+  "value": "engineering degree from RV College of Engineering",
+  "evidence": "engineering degree from RV College of Engineering"
+ }
+]

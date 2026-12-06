@@ -1,0 +1,67 @@
+id,source_entity,relation,target_entity,detail
+1,Dennis Woodside,previously_at,Dropbox,
+2,Dennis Woodside,previously_at,Google,
+3,Dennis Woodside,previously_at,Motorola Mobility,
+4,Dennis Woodside,executive_at,Freshworks,CEO and President
+5,Kady Srinivasan,previously_at,You.com,
+6,Kady Srinivasan,previously_at,Lightspeed Commerce,
+7,Kady Srinivasan,previously_at,Klaviyo,
+8,Kady Srinivasan,previously_at,Owlet Baby Care,
+9,Kady Srinivasan,previously_at,Dropbox,
+10,Kady Srinivasan,executive_at,Freshworks,Chief Marketing Officer
+11,Tyler Sloat,previously_at,Zuora,
+12,Tyler Sloat,previously_at,NetApp,
+13,Tyler Sloat,previously_at,Siebel Systems,
+14,Tyler Sloat,executive_at,Freshworks,Chief Financial Officer and Chief Operating Officer
+15,Enrique Ortegon,previously_at,DocuSign,
+16,Enrique Ortegon,previously_at,Salesforce,
+17,Enrique Ortegon,executive_at,Freshworks,Interim Global Revenue Officer
+18,Johanna Jackman,previously_at,Airtable,
+19,Johanna Jackman,previously_at,Pure Storage,
+20,Johanna Jackman,previously_at,LinkedIn,
+21,Johanna Jackman,previously_at,Microsoft,
+22,Johanna Jackman,executive_at,Freshworks,Chief People Officer
+23,Murali Swaminathan,previously_at,ServiceNow,
+24,Murali Swaminathan,executive_at,Freshworks,Chief Technology Officer
+25,Pam Sergeeff,previously_at,TiVo,
+26,Pam Sergeeff,previously_at,Rovi,
+27,Pam Sergeeff,previously_at,Macrovision,
+28,Pam Sergeeff,previously_at,Veritas Software,
+29,Pam Sergeeff,executive_at,Freshworks,Chief Legal Officer and General Counsel
+30,Alex Glanz,previously_at,Medallia,
+31,Alex Glanz,previously_at,Manuscripted,
+32,Alex Glanz,executive_at,Freshworks,Chief Strategy Officer
+33,Ryan Manning,previously_at,BMC Helix,
+34,Ryan Manning,previously_at,ServiceNow,
+35,Ryan Manning,previously_at,FreeAgent CRM,
+36,Ryan Manning,executive_at,Freshworks,Chief Product and Technology Officer
+37,Roxanne S. Austin,previously_at,DIRECTV,
+38,Roxanne S. Austin,previously_at,Move Networks,
+39,Roxanne S. Austin,previously_at,Hughes Electronics,
+40,Roxanne S. Austin,previously_at,Deloitte & Touche,
+41,Roxanne S. Austin,board_member,Freshworks,Chairperson of the Board
+42,Johanna Flower,previously_at,CrowdStrike,
+43,Johanna Flower,board_member,Freshworks,Independent Director
+44,Sameer Gandhi,previously_at,Accel,
+45,Sameer Gandhi,board_member,Freshworks,Independent Director
+46,Randy Gottfried,previously_at,AppDynamics,
+47,Randy Gottfried,board_member,Freshworks,Independent Director
+48,Barry Padgett,previously_at,Stripe,
+49,Barry Padgett,board_member,Freshworks,Independent Director
+50,Frank Pelzer,board_member,Freshworks,Independent Director
+51,Girish Mathrubootham,previously_at,Zoho,
+52,Girish Mathrubootham,co_founded,Freshworks,Co-Founder; CEO 2010-2024; former Executive Chairman
+53,Shan Krishnasamy,previously_at,Zoho,
+54,Shan Krishnasamy,co_founded,Freshworks,Co-Founder; former CTO
+55,Accel,invested_in,Freshworks,Early backer from Series A; ~25.8% pre-IPO stake
+56,Tiger Global Management,invested_in,Freshworks,Series B 2012 onward; ~26.2% pre-IPO stake
+57,CapitalG,invested_in,Freshworks,Google's growth fund
+58,Sequoia Capital India (Peak XV),invested_in,Freshworks,Led or co-led three rounds
+59,Steadview Capital,invested_in,Freshworks,Listed by CB Insights
+60,Freshworks,acquired,1CLICK.io,Video chat / co-browsing (2015-08-18)
+61,Freshworks,acquired,Konotor,Messaging / engagement (2015-12-16)
+62,Freshworks,acquired,Natero,Customer success (2019-05-21)
+63,Freshworks,acquired,AnswerIQ,AI for support (2020-02-26)
+64,Freshworks,acquired,Flint,IT automation (2020-07-09)
+65,Freshworks,acquired,Device42,IT asset discovery ($230M) (2024-05-01)
+66,Freshworks,acquired,FireHydrant,Incident management (definitive agreement; expected to close Q1 2026) (2025-12-15)

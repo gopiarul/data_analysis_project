@@ -1,0 +1,27 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2026,
+  "evidence": "joins Freshworks on 10 August 2026"
+ },
+ {
+  "field": "previous_companies",
+  "value": "BMC Helix",
+  "evidence": "Chief Product Officer at BMC Helix"
+ },
+ {
+  "field": "previous_companies",
+  "value": "ServiceNow",
+  "evidence": "helped build ServiceNow"
+ },
+ {
+  "field": "previous_companies",
+  "value": "FreeAgent CRM",
+  "evidence": "co-founded FreeAgent CRM"
+ },
+ {
+  "field": "education",
+  "value": "bachelor's degree in accounting and finance from San Diego State University",
+  "evidence": "bachelor's degree in accounting and finance from San Diego State University"
+ }
+]

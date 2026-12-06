@@ -1,0 +1,32 @@
+[
+ {
+  "field": "joined_year",
+  "value": 2022,
+  "evidence": "joined Freshworks as President in 2022"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Dropbox",
+  "evidence": "Chief Operating Officer of Dropbox"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Google",
+  "evidence": "more than ten years at Google"
+ },
+ {
+  "field": "previous_companies",
+  "value": "Motorola Mobility",
+  "evidence": "CEO of Motorola Mobility"
+ },
+ {
+  "field": "education",
+  "value": "B.S. in Industrial Relations from Cornell University",
+  "evidence": "B.S. in Industrial Relations from Cornell University"
+ },
+ {
+  "field": "education",
+  "value": "J.D. from Stanford Law School",
+  "evidence": "J.D. from Stanford Law School"
+ }
+]

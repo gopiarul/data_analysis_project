@@ -1,0 +1,319 @@
+{
+ "company": {
+  "name": "Freshworks Inc.",
+  "ticker": "NASDAQ: FRSH",
+  "founded": "2010 (as Freshdesk, Chennai, India)",
+  "hq": "San Mateo, California, USA",
+  "origin": "Chennai, India",
+  "website": "https://www.freshworks.com",
+  "employees": "5,000+ across 13 locations (company careers section)",
+  "customers": "67,000+ (company leadership page)",
+  "industry": "Software / SaaS",
+  "domain": "Customer experience (CX), CRM, IT service management (ITSM), AI-powered business software",
+  "ipo": "Nasdaq IPO, September 2021",
+  "socials": {
+   "LinkedIn": "https://linkedin.com/company/freshworks-inc",
+   "X / Twitter": "https://twitter.com/FreshworksInc",
+   "Facebook": "https://www.facebook.com/FreshworksInc",
+   "YouTube": "https://www.youtube.com/c/FreshworksInc"
+  }
+ },
+ "products": [
+  [
+   "Freshservice",
+   "ITSM"
+  ],
+  [
+   "Freshservice for MSPs",
+   "ITSM"
+  ],
+  [
+   "Freshservice for Business Teams",
+   "ITSM"
+  ],
+  [
+   "Freshdesk",
+   "Customer Service (CX)"
+  ],
+  [
+   "Freshdesk Omni",
+   "Customer Service (CX)"
+  ],
+  [
+   "Freshchat",
+   "Customer Service (CX)"
+  ],
+  [
+   "Freshsales",
+   "CRM"
+  ],
+  [
+   "Freshsales Suite",
+   "CRM"
+  ],
+  [
+   "Freshmarketer",
+   "Marketing"
+  ],
+  [
+   "Freshworks Platform",
+   "Platform & AI"
+  ],
+  [
+   "Freshworks AI (Freddy)",
+   "Platform & AI"
+  ]
+ ],
+ "locations": [
+  [
+   "San Mateo, CA",
+   "Headquarters",
+   "USA",
+   "Americas"
+  ],
+  [
+   "Denver, CO",
+   "Office",
+   "USA",
+   "Americas"
+  ],
+  [
+   "Bellevue, WA",
+   "Office",
+   "USA",
+   "Americas"
+  ],
+  [
+   "Boston, MA",
+   "Office",
+   "USA",
+   "Americas"
+  ],
+  [
+   "Chennai",
+   "Founding city and engineering hub",
+   "India",
+   "Asia-Pacific"
+  ],
+  [
+   "Bengaluru",
+   "Office",
+   "India",
+   "Asia-Pacific"
+  ],
+  [
+   "Hyderabad",
+   "Office",
+   "India",
+   "Asia-Pacific"
+  ],
+  [
+   "Sydney",
+   "Office",
+   "Australia",
+   "Asia-Pacific"
+  ],
+  [
+   "Utrecht",
+   "Office",
+   "Netherlands",
+   "Europe"
+  ],
+  [
+   "London",
+   "Office",
+   "UK",
+   "Europe"
+  ],
+  [
+   "Berlin",
+   "Office",
+   "Germany",
+   "Europe"
+  ],
+  [
+   "Paris",
+   "Office",
+   "France",
+   "Europe"
+  ]
+ ],
+ "people": {
+  "Dennis Woodside": {
+   "bg": "Joined Freshworks as President in 2022; CEO since 2024. Former COO of Dropbox; 10+ years at Google incl. CEO of Motorola Mobility. B.S. Cornell, J.D. Stanford.",
+   "src": "freshworks.com/company/leadership"
+  },
+  "Tyler Sloat": {
+   "bg": "Tyler Sloat joined Freshworks as CFO in 2020 and was named COO and CFO in 2024. Previously he was CFO at Zuora and held finance leadership roles at NetApp and Siebel Systems. He holds a B.A. in Economics from Boston College and an MBA from Stanford University Graduate School of Business.",
+   "src": "Freshworks leadership page and SEC filings"
+  },
+  "Murali Swaminathan": {
+   "bg": "Former ServiceNow executive; appointed CTO to lead global engineering and architecture.",
+   "src": "Freshworks press release; Inc42"
+  },
+  "Roxanne S. Austin": {
+   "bg": "Roxanne S. Austin has served on the Freshworks board since May 2021 and was elected Chairperson of the Board effective December 2025. She has held leadership roles at DIRECTV, Move Networks and Hughes Electronics, and was a partner at Deloitte & Touche. She holds a B.B.A. in Accounting and Business Administration from the University of Texas at San Antonio.",
+   "src": "Freshworks leadership and board pages"
+  },
+  "Randy Gottfried": {
+   "bg": "Randy Gottfried has served on the Freshworks board since September 2018. He was CFO of AppDynamics from January 2015 to April 2017. He holds a B.B.A. in Accounting from the University of Michigan and an MBA from Northwestern University's Kellogg School of Management.",
+   "src": "Freshworks leadership and board pages"
+  },
+  "Johanna Jackman": {
+   "bg": "Johanna Jackman joined Freshworks as Chief People Officer in 2023. Before that she was Chief People Officer at Airtable, Chief Human Resources Officer at Pure Storage, and Vice President of HR at LinkedIn, and earlier worked at Microsoft. She holds a Bachelor of Business degree from Queensland University of Technology.",
+   "src": "Freshworks press release, Aug 2023"
+  },
+  "Pam Sergeeff": {
+   "bg": "Pam Sergeeff joined Freshworks as Chief Legal Officer and General Counsel in 2021. Before that she was EVP, general counsel and chief compliance officer at TiVo, general counsel at Rovi, and held earlier legal roles at Macrovision and Veritas Software.",
+   "src": "Freshworks press release, Aug 2021"
+  },
+  "Alex Glanz": {
+   "bg": "Alex Glanz joined Freshworks in September 2024 as Senior Vice President of Strategy and Corporate Development and is now Chief Strategy Officer. Previously Alex Glanz was EVP of Strategy and Corporate Development at Medallia and founded Manuscripted.",
+   "src": "Third-party profiles (TheOrg, Village); verify"
+  },
+  "Enrique Ortegon": {
+   "bg": "Enrique Ortegon joined Freshworks in 2025 as Senior Vice President and General Manager of Americas Field Sales and now serves as Interim Global Revenue Officer. Previously he held executive roles at DocuSign and Salesforce. He earned a bachelor's degree in Economics from Tecnologico de Monterrey and an MBA from Stanford Graduate School of Business.",
+   "src": "Freshworks press release, Oct 2025"
+  },
+  "Sameer Gandhi": {
+   "bg": "Sameer Gandhi has served on the Freshworks board since December 2019. He is a partner at Accel, which he joined in 2008. He holds B.S. and M.S. degrees in Electrical Engineering and Computer Science from MIT and an MBA from the Stanford Graduate School of Business.",
+   "src": "Accel profile; Freshworks board page"
+  },
+  "Johanna Flower": {
+   "bg": "Johanna Flower has served on the Freshworks board since February 2020. She is a former Chief Marketing Officer of CrowdStrike and holds a B.A. in Business Administration from Brighton University, United Kingdom.",
+   "src": "Freshworks leadership page"
+  },
+  "Barry Padgett": {
+   "bg": "Barry Padgett has served on the Freshworks board since February 2020. He is CEO of Amperity and previously served as Chief Revenue Officer of Stripe.",
+   "src": "Freshworks board announcement 2021; third-party for current role"
+  },
+  "Frank Pelzer": {
+   "bg": "Frank Pelzer has served on the Freshworks board since July 2023. He is CFO of F5.",
+   "src": "Third-party summary of Freshworks board page; verify"
+  }
+ },
+ "founders": [
+  {
+   "name": "Girish Mathrubootham",
+   "title": "Co-Founder; CEO 2010-2024; former Executive Chairman",
+   "group": "Founders",
+   "bg": "Ex-Zoho. Founded Freshdesk in Oct 2010 and was CEO until May 2024, then Executive Chairman. A summary of Freshworks' board page lists Roxanne S. Austin as Chairperson effective December 2025, and he is no longer on the official leadership page.",
+   "src": "freshworks.com; third-party"
+  },
+  {
+   "name": "Shan Krishnasamy",
+   "title": "Co-Founder; former CTO",
+   "group": "Founders",
+   "bg": "Ex-Zoho colleague recruited by Girish as co-founder and CTO. Departure year differs by source (2022 vs 2023).",
+   "src": "freshworks.com/theworks; third-party"
+  }
+ ],
+ "investors": [
+  [
+   "Accel",
+   "Investor",
+   "Early backer from Series A; ~25.8% pre-IPO stake"
+  ],
+  [
+   "Tiger Global Management",
+   "Investor",
+   "Series B 2012 onward; ~26.2% pre-IPO stake"
+  ],
+  [
+   "CapitalG",
+   "Investor",
+   "Google's growth fund"
+  ],
+  [
+   "Sequoia Capital India (Peak XV)",
+   "Investor",
+   "Led or co-led three rounds"
+  ],
+  [
+   "Steadview Capital",
+   "Investor",
+   "Listed by CB Insights"
+  ]
+ ],
+ "acquisitions": [
+  [
+   "1CLICK.io",
+   "2015-08-18",
+   "Video chat / co-browsing",
+   "freshworks.com/theworks"
+  ],
+  [
+   "Konotor",
+   "2015-12-16",
+   "Messaging / engagement",
+   "third-party"
+  ],
+  [
+   "Natero",
+   "2019-05-21",
+   "Customer success",
+   "Entrepreneur India"
+  ],
+  [
+   "AnswerIQ",
+   "2020-02-26",
+   "AI for support",
+   "Entrepreneur India"
+  ],
+  [
+   "Flint",
+   "2020-07-09",
+   "IT automation",
+   "third-party"
+  ],
+  [
+   "Device42",
+   "2024-05-01",
+   "IT asset discovery ($230M)",
+   "third-party / press"
+  ],
+  [
+   "FireHydrant",
+   "2025-12-15",
+   "Incident management (definitive agreement; expected to close Q1 2026)",
+   "Freshworks press release"
+  ]
+ ],
+ "funding": [
+  [
+   "2011",
+   1,
+   "Series A"
+  ],
+  [
+   "2012",
+   5,
+   "Series B"
+  ],
+  [
+   "2014",
+   31,
+   "Series D"
+  ],
+  [
+   "2015",
+   50,
+   "Series E"
+  ],
+  [
+   "2016",
+   55,
+   "Series F"
+  ],
+  [
+   "2018",
+   100,
+   "Series G"
+  ],
+  [
+   "2019",
+   150,
+   "Series H"
+  ]
+ ]
+}
